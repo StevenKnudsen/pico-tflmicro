@@ -17,8 +17,10 @@ limitations under the License.
 #include <stdio.h>
 
 #define FIXED_POINT 16
+extern "C" {
 #include "kiss_fft.h"
 #include "tools/kiss_fftr.h"
+}
 
 int FftPopulateState(struct FftState* state, size_t input_size) {
   state->input_size = input_size;
