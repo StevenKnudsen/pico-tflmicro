@@ -8,7 +8,7 @@
 /* Patched by create_tflm_arduino.py for Arduino compatibility */
 
 #ifdef __cplusplus
-extern "C++" {
+extern "C" {
 #endif
 
 /*
